@@ -38,7 +38,7 @@
 <div class="vx-filter" role="group" aria-label="소속으로 거르기"><button type="button" class="on" aria-pressed="true" data-filter="all">전체 <small>11</small></button><button type="button" aria-pressed="false" data-filter="veilward"><i style="background-image:url(images/veilward_crest.webp)"></i>베일워드 <small>08</small></button><button type="button" aria-pressed="false" data-filter="house"><i style="background-image:url(images/house_astaroth.webp)"></i>하우스 <small>01</small></button><button type="button" aria-pressed="false" data-filter="unbound"><i style="background-image:url(images/unbound_seal.webp)"></i>언바운드 <small>01</small></button><button type="button" aria-pressed="false" data-filter="unsworn"><i style="background-image:url(images/unsworn_seal.webp)"></i>언스원 <small>01</small></button><button type="button" aria-pressed="false" data-filter="unknown">미상 <small>01</small></button></div>
 <div class="vx-files">
 <button type="button" class="vx-file open" data-file="valer" data-group="veilward house" data-reveal aria-label="발레르 모르베인 기록 열기"><span class="ph" data-img="images/portrait_valer.webp"><span class="img"></span><span class="crest" style="background-image:url(images/ravensmere_crest.webp)"></span><span class="tag vx-tag cream">COVER STORY 01</span></span><span class="cap"><span class="lab">FILE 01 / 레이븐스미어 공작</span><b>VALER</b><small>발레르 모르베인 · 28 · 188CM</small><span class="vx-arrow go">→</span></span></button>
-<button type="button" class="vx-file open" data-file="julian" data-group="veilward" data-reveal data-d="1" aria-label="줄리언 페어팩스 기록 열기"><span class="ph" data-img="images/portrait_julian.webp"><span class="img"></span><span class="crest" style="background-image:url(images/seal_seal_office.webp);opacity:.35"></span><span class="tag vx-tag cream">COVER STORY 11</span></span><span class="cap"><span class="lab">FILE 11 / 인장국 심사과장</span><b>JULIAN</b><small>줄리언 페어팩스 · 34 · 188CM</small><span class="vx-arrow go">→</span></span></button>
+<button type="button" class="vx-file open rec" data-file="julian" data-group="veilward" data-reveal data-d="1" aria-label="줄리언 페어팩스 기록 열기"><span class="ph" data-img="images/portrait_julian.webp"><span class="img"></span><span class="crest" style="background-image:url(images/seal_seal_office.webp);opacity:.35"></span><i class="clip"></i><span class="tag vx-tag cream">RECORD 11</span></span><span class="cap"><span class="lab">FILE 11 / 인장국 심사과장</span><b>JULIAN</b><small>줄리언 페어팩스 · 34 · 188CM</small><span class="vx-arrow go">→</span></span></button>
 <div class="vx-file sealed" data-group="veilward" data-reveal data-d="2"><span class="ph"><span class="seal" style="background-image:url(images/veilward_seal.webp)"></span><span class="q">?</span><span class="scan animate__animated animate__infinite animate__slideOutDown animate__slower"></span></span><span class="cap"><span class="lab">FILE 02 / 베일워드</span><b>?</b><small>기록 봉인</small></span></div>
 <div class="vx-file sealed" data-group="veilward" data-reveal data-d="3"><span class="ph"><span class="seal" style="background-image:url(images/veilward_seal.webp)"></span><span class="q">?</span><span class="scan animate__animated animate__infinite animate__slideOutDown animate__slower animate__delay-1s"></span></span><span class="cap"><span class="lab">FILE 03 / 베일워드</span><b>?</b><small>기록 봉인</small></span></div>
 <div class="vx-file sealed" data-group="veilward" data-reveal><span class="ph"><span class="seal" style="background-image:url(images/veilward_seal.webp)"></span><span class="q">?</span><span class="scan animate__animated animate__infinite animate__slideOutDown animate__slower animate__delay-2s"></span></span><span class="cap"><span class="lab">FILE 04 / 베일워드</span><b>?</b><small>기록 봉인</small></span></div>
@@ -89,24 +89,22 @@
 <dialog class="vx-modal" id="file-julian" aria-labelledby="file-julian-name">
 <div class="vx-modal-bar"><span>PERSONNEL FILE · 11</span><button type="button" class="vx-x" data-close>닫기<i></i></button></div>
 <div class="vx-pf">
-<div class="vx-pf-ph is-mag" data-img="images/portrait_julian.webp"><span class="img"></span><span class="crest" style="background-image:url(images/veilward_seal.webp);opacity:.25"></span><span class="ph-note">인물 이미지 · 세로 컷</span><span class="mag" aria-hidden="true"><span class="hd"><span>위협해도, 울어도,</span><span>가주가 찾아와도</span><b>반려</b></span><i class="badge"><em>Cover<br>Story</em></i><span class="ft"><b class="en" style="--fs:19.7">JULIAN</b><span class="row"><span class="nm"><small>THE SEAL OFFICE · REVIEW</small>줄리언<br>페어팩스</span><span class="bc"><i></i><small>COVER STORY 11</small></span></span></span></span></div>
+<div class="vx-pf-ph rec" data-img="images/portrait_julian.webp"><span class="img"></span><i class="clip"></i><span class="cap">AC-SO-034</span></div>
 <div class="vx-pf-top"><div class="vx-stamp sm"><span>베일워드 공식 기록 · 문서번호 VW-0011</span><b>외부 반출 금지</b></div>
-<span class="lab">COVER STORY 11 · THE SEAL OFFICE · REVIEW</span>
+<span class="lab">PERSONNEL RECORD · No. AC-SO-034</span>
 <h2 id="file-julian-name">JULIAN<small>줄리언 페어팩스</small></h2>
-<p class="quote">위협해도, 울어도, 가주가 찾아와도 반려.</p>
-<div class="vx-kv"><div><span>소속</span><b>협약원 인장국 · 심사과</b><i class="mk" style="background-image:url(images/seal_seal_office.webp)"></i></div><div><span>직책</span><b>심사과장 · 하우스 아스타로트 전담</b><i class="mk" style="background-image:url(images/house_astaroth.webp)"></i></div><div><span>등급</span><b>과장급 · 국장 대면 허가</b></div><div><span>분류</span><b>각성자 · 루시드 등록</b><i class="mk" style="background-image:url(images/seal_lucid.webp)"></i></div></div>
+<div class="vx-kv"><div><span>소속</span><b>협약원 인장국 · 심사과</b><i class="mk" style="background-image:url(images/seal_seal_office.webp)"></i></div><div><span>직책</span><b>심사과장 · 하우스 아스타로트 전담</b></div><div><span>신체</span><b>188CM · 34 · ENGLAND</b></div><div><span>등급</span><b>과장급 · 국장 대면 허가</b></div></div>
 </div>
 </div>
 <div class="vx-pf-body">
 <div class="vx-pf-rows">
-<div><span>소개<small>PROFILE</small></span><p>계약 등기 심사, 소환 등록, 타 기관 공문 심사를 맡는 인장국 심사과의 과장.</p></div>
 <div><span>외형<small>APPEARANCE</small></span><p>부드러운 곱슬 흑발에 눈꼬리가 처진 옅은 회갈색 눈. 입꼬리가 늘 조금 올라가 있는 순한 얼굴이다.<br>188cm, 마른 편에 자세가 바르다. 회색 정복에 금 넥타이핀 하나, 소매 끝엔 언제나 잉크 자국이 있다.</p></div>
-<div><span>성격<small>TEMPERAMENT</small></span><p><b class="hl">누구에게나 같은 미소로, 누구에게도 규칙을 굽히지 않는다.</b><br>위협해도, 울어도, 가주가 찾아와도 ‘죄송해요’부터 말하고 반려 도장을 찍는다.<br>대신 쪽지에 되는 방법을 세 개 적어 준다. 악성 민원 앞에서도 미소는 그대로, 눈만 조금 비어 있을 뿐.</p></div>
-<div><span>한 줄<small>NOTE</small></span><p style="padding-left:14px;border-left:3px solid #ca5;font-weight:800;color:#fef3c7">죄송해요.</p></div>
+<div><span>성격<small>TEMPERAMENT</small></span><p>누구에게나 같은 미소로, 누구에게도 규칙을 굽히지 않는다. 위협해도, 울어도, 가주가 찾아와도 ‘죄송해요’부터 말하고 반려 도장을 찍는다.<br>대신 쪽지에 되는 방법을 세 개 적어 준다. 악성 민원 앞에서도 미소는 그대로, 눈만 조금 비어 있을 뿐.</p></div>
+<div><span>비고<small>REMARKS</small></span><p>각성자 · 루시드 등록<br>능력 · MACULA (얼룩)</p></div>
 </div>
 </div>
 <div class="vx-pf-foot">
-<a class="vx-btn" href="julian.html">소개 페이지 열기 <span>→</span></a>
+<a class="vx-btn" href="julian.html">인사 기록 열기 <span>→</span></a>
 <a class="vx-btn ghost" role="link" aria-disabled="true">챗봇 링크 · 준비 중</a>
 </div>
 </dialog>
